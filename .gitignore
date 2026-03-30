@@ -1,0 +1,7 @@
+node_modules/
+.pulumi/
+bin/
+dist/
+*.tsbuildinfo
+Pulumi.*.yaml
+!Pulumi.yaml

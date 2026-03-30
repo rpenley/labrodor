@@ -1,0 +1,7 @@
+name: labrodor
+runtime:
+  name: nodejs
+  options:
+    typescript: true
+description: Pulumi skeleton for provisioning a practical Proxmox homelab.
+main: src/index.ts
